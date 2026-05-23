@@ -333,10 +333,12 @@ for hook in hooks:
 ```gradcheck``` 是 PyTorch 用来 **验证自定义backward是否正确** 的工具。具体来说是比较 **解析梯度** 和 **数值梯度**，如果两者接近则正确，反之错误。
 
 解析梯度就是自定义 backward 计算得出的梯度，数值梯度则是
+
 $$
 f'(x) \approx \frac{f(x+\epsilon)-f(x-\epsilon)}{2\epsilon}
 $$
-即 **有限差分**，用函数变化（$[-\epsilon,\epsilon]$​）均值近似导数，且误差小于一定限度
+
+即 **有限差分**，用函数变化（ $[-\epsilon,\epsilon]$ ​）均值近似导数，且误差小于一定限度
 
 ```python
 import torch
