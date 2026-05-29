@@ -53,12 +53,11 @@
 
 - [x] [DistributedDataParallel (DDP)](https://github.com/ZhuangshengLi/PyTorch-SourceCode-Overview/wiki/数据并行)
 
+- [x] [torch.optim优化器与参数更新机制](https://github.com/Beater-0x7ff/PyTorch-SourceCode-Overview/wiki/torch.optim)
+
 ---
 
 ## 计划更新
-
-- [ ] torch.optim  
-      优化器与参数更新机制
 
 - [ ] torch.cuda.amp  
       自动混合精度（AMP）
